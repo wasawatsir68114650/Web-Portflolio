@@ -1,8 +1,10 @@
+import profileImg from '../assets/profile.jpg';
+
 export const portfolioData = {
   personal: {
     name: "Tamp Wasawat",
     role: "Full Stack & Frontend Developer",
-    avatar: "/profile.jpg",
+    avatar: profileImg,
     tagline: "Crafting beautiful, high-performance web experiences with modern technologies.",
     shortBio: "Hi, I'm Tamp (Wasawat) — a passionate developer based in Bangkok. I specialize in building responsive, accessible, and performant web applications using React, Node.js, and modern cloud stacks.",
     location: "Bangkok, Thailand",
